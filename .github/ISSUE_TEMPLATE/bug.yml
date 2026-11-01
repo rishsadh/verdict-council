@@ -1,0 +1,27 @@
+name: Bug
+description: Something did not work
+title: "Bug: "
+body:
+  - type: input
+    id: ai
+    attributes:
+      label: Which AI did you use?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it go wrong?
+      options:
+        - The web page
+        - The Claude Code skill
+        - The copy-paste prompt
+        - Making the card from the reply
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true

@@ -11,7 +11,7 @@ Run a council review of the user's draft.
 
 1. Ask which mode if it is not clear: Post, Pricing and offer, Landing page, Design, Decision or Proposal. Default to Post.
 2. Read `modes/<mode>.md` for the seat weights, the extra questions and the verdict bar.
-3. Read every file in `seats/`. Play each seat in turn. Each seat answers in exactly this shape: Objection (one sentence), Evidence from the draft (a short quote), Fix (one sentence), Severity (1 to 3, 3 is worst). No praise.
+3. Read every file in `seats/`. Play each seat in turn and show each seat's answer under its name. Each seat answers in exactly this shape: Objection (one sentence), Evidence from the draft (a short quote), Fix (one sentence), Severity (1 to 3, 3 is worst). No praise.
 4. Write the Chair's output in this order:
    - VERDICT: Ship, Fix or Kill, judged against the mode's verdict bar.
    - TOP 3 OBJECTIONS: ranked by severity weighted by the mode, then by how many seats raised it.
