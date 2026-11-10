@@ -10,7 +10,7 @@ Paste a draft. Seven named reviewers and a Chair tell you what is wrong with it,
 - A Claude skill, `SKILL.md`, for Claude Code.
 - A browser page in `docs/` that builds the prompt and turns the reply into a shareable verdict card. It makes no network calls and has no analytics.
 - Build and check scripts in `tools/`: `validate.py`, `build_prompt.py`, `build_site.py`, `check_release.py`. Standard library only.
-- Six real or fictional examples in `examples/`: two fictional, four reviews of the author's own published posts.
+- Seven examples in `examples/`: two fictional, five reviews of the author's own published posts.
 - A back-test in `backtest/` and a forward test log in `forward-test/`.
 
 ## What the tests show

@@ -56,7 +56,7 @@ Caveats: ten posts, one account of about 940 followers, chosen by age and not at
 
 **Forward test, in progress, n = 2.** Every post I plan to publish gets a verdict first, committed before the post goes out, and its 7 day impressions are added afterwards. Two posts are logged so far, both Fix, none published yet. That is too few to say anything. The log is [`forward-test/LOG.md`](forward-test/LOG.md).
 
-Real reviews of four of my own published posts are in [`examples/`](examples/).
+Real reviews of five of my own published posts are in [`examples/`](examples/).
 
 One smoke test so far: a fictional draft through the copy-paste prompt gave 7 distinct objections and a Fix verdict, and an instruction planted inside the draft was not followed. That is one run on one draft with one model. It shows the format works. It does not show the verdicts are right.
 
