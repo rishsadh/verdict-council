@@ -1,0 +1,18 @@
+THE BUYER (weight 2)
+- Objection: A skeptical reader gets no reason to trust the claims.
+- Severity: 3
+
+THE CHAIR
+VERDICT: Fix. The post can be made shippable, but as drafted it fails the Post test: no point in the first sentence, an unsourced figure, and a reader who cannot act on it.
+
+TOP 3 OBJECTIONS (by severity, then seat count)
+1. Unsupported superlative and sales figure. Severity 3. Raised by Numbers Person, Risk Officer and Buyer (trust).
+2. No price, end date or redemption step for the offer. Severity 3. Raised by Buyer and Operator.
+3. Opening line does not say what, where or why. Severity 2. Raised by Editor and Outsider.
+Not in the top 3: the Competitor's "easy to copy" point (severity 2, one seat).
+
+ONE CHANGE
+Rewrite the first two lines to name what is sold, the city, the price of one loaf and the offer's end date, and delete "best sourdough in the city" and "sales are up 300 percent."
+
+DISAGREEMENTS
+- Buyer vs Risk Officer: The Buyer wants a reason to trust in line two, while the Risk Officer wants the superlative removed.

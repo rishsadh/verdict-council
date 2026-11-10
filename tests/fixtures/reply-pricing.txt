@@ -1,0 +1,18 @@
+VERDICT: Fix. The price is stated (49,999 rupees), but scope and result are not, and the rival and slot claims do not survive a skeptical read.
+
+TOP 3 OBJECTIONS:
+1. The scope of "everything" and the lifetime promise are undefined, so the buyer cannot tell what the price covers. Raised by buyer (3), operator (3) and risk (3). Weighted score 21.
+   Evidence: "It includes everything: styling, tailoring, a lifetime of alterations and priority support."
+   Fix: Name each inclusion, and state the alteration limit (years or count) and the support response window.
+2. The rival price claim has no baseline or source, and the "3 slots left" count has no source or date. Raised by numbers (3). Weighted score 9.
+   Evidence: "Our competitors charge far more."
+   Fix: Name a sourced rival price with a date, or remove the comparison and any slot count you cannot verify.
+3. Nothing in the draft separates this bundle from a rival's, so a rival can copy it. Raised by competitor (2). Weighted score 6.
+   Evidence: "styling, tailoring, a lifetime of alterations and priority support."
+   Fix: State the one element that only Northwind Fitting Co. offers.
+
+ONE CHANGE: Replace "It includes everything" with each named inclusion and the stated limit on lifetime alterations.
+
+DISAGREEMENTS:
+- Editor wants "It includes everything:" cut for brevity; outsider wants a plain sentence added saying what a wardrobe package is.
+- Numbers wants a sourced rival price; competitor sees a named rival price as a benchmark a rival can undercut.

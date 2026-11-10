@@ -1,0 +1,21 @@
+name: Seat request
+description: Ask for a new seat or mode
+title: "Seat request: "
+body:
+  - type: input
+    id: seat
+    attributes:
+      label: Name of the seat
+      placeholder: The Lawyer, The Parent, The Investor
+    validations:
+      required: true
+  - type: textarea
+    id: lens
+    attributes:
+      label: What does this seat look for that the current seats miss?
+    validations:
+      required: true
+  - type: textarea
+    id: draft
+    attributes:
+      label: A draft where it would have helped (no private or client material)
