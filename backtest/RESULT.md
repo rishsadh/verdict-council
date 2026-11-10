@@ -4,7 +4,7 @@ Read on 10 Nov 2026. n = 10. One account.
 
 ## What was run
 
-- The 10 oldest posts visible on one LinkedIn Activity page (26 Sep to 22 Oct 2026). The Activity page stopped loading older posts after 20.
+- The 10 oldest posts visible on one LinkedIn Activity page (shown as 3 weeks to 1 month old on 10 Nov 2026). The Activity page stopped loading older posts after 20.
 - Each post was scored once, in Post mode, by a separate small Claude Haiku agent. The agent was given `prompt/council.md` and the text of that one post. It never saw impressions, reactions, comments or the other posts.
 - The verdicts were committed (`verdicts.jsonl`) before the impression counts were read.
 - The author had already seen impression counts for some of these posts in an earlier session. That is why the scorer was isolated.
