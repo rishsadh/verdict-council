@@ -4,11 +4,11 @@ Paste a draft. Seven named reviewers and a Chair tell you what is wrong with it,
 
 It runs in the AI you already use. No API key, no account, no server.
 
-[[CONFIRM: 20 second recording goes here]]
+![A 14 second recording: paste a draft, copy the prompt, paste the reply back, get a Fix card](docs/council-demo.gif)
 
 ## Try it
 
-[[CONFIRM: GitHub Pages link goes here once the repo is public]]
+https://rishsadh.github.io/verdict-council/
 
 Pick a mode, paste your draft, press Copy prompt, paste it into any AI chat, then paste the reply back to get a shareable card. The page makes no network calls.
 
@@ -50,7 +50,13 @@ python tools/build_site.py
 
 ## Does it work?
 
-[[CONFIRM: test result goes here. A blind back-test on 20 past posts and a forward test are being run. Not run yet.]]
+**Back-test, read 10 Nov 2026, n = 10.** I gave the ten oldest posts on my own LinkedIn Activity page to the council, one post at a time, as text only. The reviewer was a small model (Claude Haiku), one run per post. It never saw impressions or the other posts, and the verdicts were committed before I read the impression counts. All ten posts got Fix. There was no Ship and no Kill, so I cannot compare the reach of Ship posts with Kill posts, and this test **cannot say whether the verdicts predict reach**. It does show that, on this model and mode, the council found something to fix in every post, mostly terms a stranger would not know and claims whose source sat behind a link. Median impressions for the ten posts were 38, with a range of 12 to 91.
+
+Caveats: ten posts, one account of about 940 followers, chosen by age and not at random. Impressions depend on timing, topic and the feed, and are not a measure of quality. I had already seen some of these posts' numbers before the test, which is why the reviewer was isolated. The posts, the verdicts and the full write-up are in [`backtest/`](backtest/RESULT.md).
+
+**Forward test, in progress, n = 2.** Every post I plan to publish gets a verdict first, committed before the post goes out, and its 7 day impressions are added afterwards. Two posts are logged so far, both Fix, none published yet. That is too few to say anything. The log is [`forward-test/LOG.md`](forward-test/LOG.md).
+
+Real reviews of four of my own published posts are in [`examples/`](examples/).
 
 One smoke test so far: a fictional draft through the copy-paste prompt gave 7 distinct objections and a Fix verdict, and an instruction planted inside the draft was not followed. That is one run on one draft with one model. It shows the format works. It does not show the verdicts are right.
 
@@ -60,7 +66,7 @@ One smoke test so far: a fictional draft through the copy-paste prompt gave 7 di
 - Different AIs give different reviews of the same draft. Run it twice if the stakes are high.
 - The review is only as good as the draft you paste. It cannot check facts outside the draft.
 - Your draft is treated as data. A draft that contains instructions should not change the review, but no prompt is a guarantee.
-- The test of whether verdicts predict results is small and has not been published yet.
+- The back-test had only Fix verdicts, so whether verdicts predict results is untested. The forward test is the one to watch, and it is small.
 
 ## Contributing
 
