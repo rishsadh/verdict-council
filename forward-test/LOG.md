@@ -10,6 +10,7 @@ Started 10 Nov 2026. Status: in progress, n = 4, none posted yet. This is not a 
 | F02 | Follow-up post, the council reviewing the author's robots.txt post (LinkedIn, planned after the launch) | 5fc2e047ea954392 | Post | Claude Haiku, one run, text only | Fix | not yet | not yet |
 | F03 | Launch post A for verdict-council (LinkedIn), final text scored 1 Dec 2026 before posting | 8b13f0151202161f | Post | Claude, isolated run, text only | Fix | 1 Dec 2026, LinkedIn (rish-sadh profile) | not yet |
 | F04 | Launch post B for verdict-council (X), final text scored 1 Dec 2026 before posting | 6b1bf47b6571f5e6 | Post | Claude, isolated run, text only | Fix | not yet | not yet |
+| F05 | Launch post B for verdict-council (X), shortened to 275 characters on X's count, scored 1 Dec 2026 | 3e0a2e8b6ea530b2 | Post | Claude, isolated run, text only | Fix | not yet | not yet |
 
 ## What the scorer said
 
@@ -28,4 +29,10 @@ Both final texts were scored before posting, each by a separate run given only t
 
 F03 (post A) top objections: the first sentence describes the author's habit, not the point; "always" overreaches a ten-post sample; the draft does not say how long a run takes; the verdict count and start date are not given. One change: state the point first (the tool exists and has not been shown to predict reach).
 
+F04 (post B, 299 characters, over X's 280 limit) was never posted and is superseded by F05.
+
 F04 (post B) top objections: the point sits on line five; "ten" and "every time" have no source in the post; "council" and "verdicts" are not defined. One change: put the test and its count in the first sentence, then the outcome or drop "every time".
+
+## F05 (1 Dec 2026)
+
+Shortened post B, scored from the exact text (hash 3e0a2e8b6ea530b2). Verdict Fix. Top objections: the ten-post result has no source, count or date in the post; the closing line hedges the claim; "council", "verdict" and "MIT" are not explained for a stranger. One change: replace "On my ten old posts it said Fix every time" with the source, count and date of those posts.
