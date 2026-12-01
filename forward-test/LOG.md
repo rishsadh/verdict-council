@@ -8,7 +8,7 @@ Started 10 Nov 2026. Status: in progress, n = 4, none posted yet. This is not a 
 |---|---|---|---|---|---|---|---|
 | F01 | Launch post for verdict-council (LinkedIn, planned Tue 17 Nov 2026) | 23327acd2f4c3040 | Post | Claude Haiku, one run, text only | Fix | not yet | not yet |
 | F02 | Follow-up post, the council reviewing the author's robots.txt post (LinkedIn, planned after the launch) | 5fc2e047ea954392 | Post | Claude Haiku, one run, text only | Fix | not yet | not yet |
-| F03 | Launch post A for verdict-council (LinkedIn), final text scored 1 Dec 2026 before posting | 8b13f0151202161f | Post | Claude, isolated run, text only | Fix | 1 Dec 2026, LinkedIn (rish-sadh profile) | not yet |
+| F03 | Launch post A for verdict-council (LinkedIn), final text scored 1 Dec 2026 before posting | 8b13f0151202161f | Post | Claude, isolated run, text only | Fix | 1 Dec 2026, LinkedIn (rish-sadh profile). Posted from the wrong browser profile (Reidify). REMOVED 1 Dec 2026 by Rish's approval; 46 impressions were shown at removal, which is not a 7 day figure | removed 1 Dec 2026, not measured |
 | F04 | Launch post B for verdict-council (X), final text scored 1 Dec 2026 before posting | 6b1bf47b6571f5e6 | Post | Claude, isolated run, text only | Fix | not yet | not yet |
 | F05 | Launch post B for verdict-council (X), shortened to 275 characters on X's count, scored 1 Dec 2026 | 3e0a2e8b6ea530b2 | Post | Claude, isolated run, text only | Fix | 1 Dec 2026, X (rish_sadh), https://x.com/rish_sadh/status/2127652984834465811 | not yet |
 
